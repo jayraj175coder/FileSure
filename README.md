@@ -6,6 +6,7 @@ A fast, zero-login client-side search web app over FileSure's 600-company Indian
 
 - **Live URL:** `https://<your-vercel-app>.vercel.app` *(replace with deployed Vercel link)*
 - **GitHub Repo:** `https://github.com/jayraj175coder/FileSure`
+- **Full AI Chats:** [`ai-chats/`](./ai-chats/) *(both unedited conversations — [Gemini planning chat](https://gemini.google.com/app/678f8c5d3ce2baab) + Antigravity build transcript)*
 
 ## How the Hybrid Search Pipeline Works
 
